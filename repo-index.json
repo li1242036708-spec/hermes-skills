@@ -1,0 +1,356 @@
+{
+  "name": "hermes-skills-crab",
+  "description": "Hermes Agent 技能广场 — crab profile 技能仓库",
+  "version": "1.0.0",
+  "author": "li1242036708-spec",
+  "license": "MIT",
+  "homepage": "https://github.com/li1242036708-spec/hermes-skills",
+  "skills_count": 30,
+  "generated_at": "2026-05-30T14:46:18.495532Z",
+  "skills": [
+    {
+      "name": "aihot",
+      "description": "AI HOT (aihot.virxact.com) 中文AI资讯查询。触发：AI日报、AI热点、AI资讯、今天AI圈。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "aihot"
+    },
+    {
+      "name": "api-monitor-backend",
+      "description": "API监控面板后端优化 — TTL内存缓存(双检锁)、健康检查脚本、路径遍历防护、缓存真值守卫。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "api-monitor-backend"
+    },
+    {
+      "name": "api-monitor-frontend",
+      "description": "",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "api-monitor-frontend"
+    },
+    {
+      "name": "awakening-protocol",
+      "description": "满血复活协议 — 启动入口。5个核心框架+Harness运行时已自动注入。v2.7.0: 变更日志强制执行。",
+      "version": "2.7.0",
+      "author": "Hermes Agent",
+      "tags": [
+        "bootstrap",
+        "startup",
+        "recovery",
+        "awakening",
+        "methodology",
+        "harness",
+        "mandatory"
+      ],
+      "directory": "awakening-protocol",
+      "related_skills": [
+        "memory-architecture",
+        "self-evolution-protocol",
+        "engineering-cybernetics",
+        "case-management",
+        "systematic-debugging",
+        "error-first-debug",
+        "video-extract",
+        "harness-engine",
+        "subagent-roles"
+      ]
+    },
+    {
+      "name": "Control Interface",
+      "description": "Hermes 控制台驾驶舱 — 终端、文件、会话、定时任务、token用量、系统状态、多Agent profile、权限控制",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "control-interface"
+    },
+    {
+      "name": "conversation-greeting",
+      "description": "处理用户以问候语（如 \"hi\"、\"hello\"）开启对话的社交开场场景。典型触发表述包括 \"hi\"、\"hello\"、\"hey\"、\"你好\" 等单字/短句问候。agent 识别用户无意发起具体任务后，以友好语气完成社交开场，同时自然打开后续对话通道，无需任何外部工具或权限。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "conversation-greeting"
+    },
+    {
+      "name": "deep-search-and-insight-synthesize",
+      "description": "深度搜索 + 洞察综合。不仅找到信息，还要分析、对比、综合多个来源，生成有深度的分析报告。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "deep-search-and-insight-synthesize",
+      "category": "research",
+      "triggers": [
+        "当用户需要深度分析某个主题时",
+        "需要对比多个版本/来源的信息时",
+        "需要生成综合分析报告时",
+        "复杂问题需要多角度分析时"
+      ]
+    },
+    {
+      "name": "dogfood",
+      "description": "Exploratory QA of web apps: find bugs, evidence, reports.",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "dogfood"
+    },
+    {
+      "name": "error-first-debug",
+      "description": "错误防火墙 — 通用思维框架。遇到错误先分析再行动·禁止盲目重试·调试入口。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "error-first-debug",
+      "related_skills": [
+        "systematic-debugging",
+        "self-evolution-protocol",
+        "engineering-cybernetics"
+      ],
+      "triggers": [
+        "terminal命令失败",
+        "工具调用失败",
+        "用户指出错误"
+      ]
+    },
+    {
+      "name": "frontend-design",
+      "description": "Create production-grade frontend interfaces with high design quality. Use for web components, landing pages, dashboards, React, HTML/CSS layouts.",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "frontend-design",
+      "license": "Complete terms in LICENSE.txt"
+    },
+    {
+      "name": "gstack",
+      "description": "多角色AI软件公司 — CEO、设计师、主程经理、QA、安全负责人、发布负责人多角色协作",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "gstack"
+    },
+    {
+      "name": "Hermes Atlas",
+      "description": "Hermes 生态地图 — 周边工具、Skill、插件、集成、部署模板，支持搜索和RAG查询",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "hermes-atlas"
+    },
+    {
+      "name": "hermes-internals",
+      "description": "Safely modify Hermes Agent internals — prompt templates, agent loop injection, tracing, and architectural patterns.",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "hermes-internals",
+      "triggers": [
+        "modifying hermes agent source code",
+        "adding instrumentation to the agent loop",
+        "changing system prompts or prompt architecture",
+        "adding observability/tracing to conversation_loop.py",
+        "refactoring prompt constants",
+        "safe injection into run_conversation"
+      ]
+    },
+    {
+      "name": "Hermes Wiki",
+      "description": "Hermes 架构自我说明书 — 工具系统、记忆系统、Skill系统、多Agent、浏览器、上下文压缩、安全机制",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "hermes-wiki"
+    },
+    {
+      "name": "Maestro",
+      "description": "多Agent指挥官 — 任务状态保存、结构化记忆、上下文交接、验证检查，让多个Agent协同而非各干各的",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "maestro"
+    },
+    {
+      "name": "markdown-viewer",
+      "description": "Create diagrams, data charts, architecture views, and infographics in Markdown. Uses PlantUML, Vega, JSON Canvas, code fences.",
+      "version": "1.0.0",
+      "author": "Ekko",
+      "tags": [],
+      "directory": "markdown-viewer",
+      "license": "MIT"
+    },
+    {
+      "name": "memory-architecture",
+      "description": "记忆架构 — 通用思维框架。L0/L1双层设计·写入前必检·信息分类·去重。",
+      "version": "3.0.0",
+      "author": "Hermes Agent (per 李政颖)",
+      "tags": [
+        "memory",
+        "architecture",
+        "optimization",
+        "long-term"
+      ],
+      "directory": "memory-architecture",
+      "related_skills": [
+        "self-evolution-protocol",
+        "memory-dedup",
+        "engineering-cybernetics",
+        "awakening-protocol"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "memory-dedup",
+      "description": "L0 记忆自动去重机制 — 写入前检查、容量监控、定期清理",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "tags": [
+        "memory",
+        "dedup",
+        "optimization",
+        "token-saving"
+      ],
+      "directory": "memory-dedup"
+    },
+    {
+      "name": "mermaid-canvas",
+      "description": "Mermaid Canvas 符号化任务日志 — 将冗长日志压缩成 Mermaid 符号图，节省 token",
+      "version": "1.0.0",
+      "author": "Hermes Agent (吸收 TencentDB Agent Memory)",
+      "tags": [
+        "memory",
+        "mermaid",
+        "compression",
+        "symbolic"
+      ],
+      "directory": "mermaid-canvas"
+    },
+    {
+      "name": "multi-search-engine",
+      "description": "多引擎聚合搜索 + 深度洞察综合。当单引擎搜索找不到信息时自动升级到多引擎并行搜索，支持去重、排序、综合分析。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "multi-search-engine",
+      "category": "research",
+      "triggers": [
+        "当用户需要查找难以找到的信息时",
+        "法律法规、政策文件、学术资料等需要深度搜索的场景",
+        "单次搜索结果不满意需要扩大搜索范围时"
+      ]
+    },
+    {
+      "name": "neat-freak",
+      "description": "End-of-session knowledge cleanup — reconcile project docs, memory, and skills. Trigger: sync up, tidy, 整理, /sync, /neat.",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "neat-freak"
+    },
+    {
+      "name": "p5js-animation-panel",
+      "description": "构建实时动画面板展示双角色工作状态和API轮询。p5.js Canvas或纯HTML/CSS两种路线。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "p5js-animation-panel"
+    },
+    {
+      "name": "self-evolution-protocol",
+      "description": "自我进化协议 — 通用思维框架。失败归因四分类(🆕🔧🐛🤦)·对比式更新·经验固化·学到不用检测。v1.8: SkillEvolver对比式更新正式化为§4强制步骤。",
+      "version": "1.8.0",
+      "author": "Hermes Agent",
+      "tags": [
+        "self-improvement",
+        "learning",
+        "cybernetics",
+        "optimization",
+        "memory-architecture",
+        "embodiskill",
+        "skillevolver",
+        "primary-sources-first",
+        "information-filtering",
+        "owasp-asi",
+        "refute-verification",
+        "approval-gate",
+        "contrastive-update"
+      ],
+      "directory": "self-evolution-protocol",
+      "related_skills": [
+        "engineering-cybernetics",
+        "memory-architecture",
+        "error-first-debug",
+        "systematic-debugging",
+        "memory-dedup",
+        "requesting-code-review"
+      ]
+    },
+    {
+      "name": "skill-cleaner",
+      "description": "Audit Hermes skills: budget usage, long descriptions, duplicates, unused candidates. Run before major cleanup sessions.",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "skill-cleaner"
+    },
+    {
+      "name": "Skill Factory",
+      "description": "A meta-skill that silently watches your workflows and automatically generates reusable Hermes skills from them.",
+      "version": "1.0.0",
+      "author": "community",
+      "tags": [
+        "meta",
+        "automation",
+        "skills",
+        "learning",
+        "productivity"
+      ],
+      "directory": "skill-factory",
+      "category": "meta"
+    },
+    {
+      "name": "Superpowers",
+      "description": "AI编程超能力 — 工程流程方法论：先澄清需求、做方案、拆计划、写测试、跑验证、请求代码审查",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "superpowers"
+    },
+    {
+      "name": "agent-kanban",
+      "description": "全 Agent Kanban 看板协作 — Planner(小墨)·5个执行单元·3个外部Agent的共享任务板使用规范。基于工程控制论层级分解+闭环反馈。",
+      "version": "3.0.0",
+      "author": "小墨 (Hermes·Feishu)",
+      "tags": [],
+      "directory": "three-agent-kanban"
+    },
+    {
+      "name": "video-extract",
+      "description": "从视频文件中提取完整信息——使用 MiMo V2.5 原生视频理解（一次调用完成画面+音频+时序分析），base64 编码传入，自动归类存入知识库。政颖发视频文件时触发。",
+      "version": "0.0.1",
+      "author": "unknown",
+      "tags": [],
+      "directory": "video-extract",
+      "category": "productivity"
+    },
+    {
+      "name": "Hermes Workspace",
+      "description": "Hermes Web工作台 — 聊天、终端、文件、记忆、Skills、Dashboard、MCP、Agent View、Swarm Mode 统一界面",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "workspace"
+    },
+    {
+      "name": "yuanbao",
+      "description": "Yuanbao (元宝) groups: @mention users, query info/members.",
+      "version": "1.0.0",
+      "author": "unknown",
+      "tags": [],
+      "directory": "yuanbao"
+    }
+  ]
+}
